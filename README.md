@@ -30,13 +30,12 @@ Target to predict: `target` (1 = heart disease, 0 = no heart disease)
 - Cross-validation gives a more reliable accuracy than a single train-test split, especially for a small dataset.
 - The feature importance chart shows which medical measurements the Random Forest relied on most.
 
-(See the notebook output for the exact accuracy scores and feature importances.)
 
 ## Files
 - `decision_trees_random_forests.ipynb` - notebook with all the code
 - `heart.csv` - dataset
 - `tree.dot` - Graphviz file of the decision tree (created when the notebook runs)
-- `interview_answers.md` - answers to the interview questions
+
 
 ## How to Run
 Install the libraries with:
